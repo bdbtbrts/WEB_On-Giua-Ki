@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>câu 1</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="cau1.js"></script>
+</head>
+<body>
+    <table id="table" border="1">
+        <tr>
+            <th>
+                <p>Lương</p>
+            </th>
+            <td style="width: 300px;">
+                <input id="luongInput" type="number">
+            </td>
+        </tr>
+        <tr>
+            <th>Hệ số lương</th>
+            <td><input id="hesoInput" type="number"></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center;"><button type="button" onclick="Tinhluongthang()">Tính lương tháng</button></td>
+        </tr>
+        <tr>
+            <th>Lương tháng</th>
+            <td id="luongthang"></td>
+        </tr>
+    </table>
+</body>
+</html>

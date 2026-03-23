@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>thực đơn</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="cau3.js"></script>
+</head>
+<body>
+    <table id="table" border="1" style="border-collapse: collapse; font-size: 20px;">
+        <tr>
+            <td style="width: 400px;"><span id="submitTime"></span></td>
+            <td style="width: 370px;">Nhân viên: Nguyễn văn a</td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center;"><strong>THỰC ĐƠN</strong></td>
+        </tr>
+        <tr>
+            <td colspan="2" style="padding:20px">
+                <table border="1" style="border-collapse: collapse;margin-left:300px">
+                <tr style="padding:20px;width: 120px; text-align: center;"><td><strong>Bàn</strong></td>
+                <td style="padding:20px;width: 100px;"><strong>Món ăn</strong></td></tr>
+                <tr>
+                    <td>
+                        <div id="ban">
+                        <select class="soban" style="padding:10px">
+                            <option value="Bàn 1">Bàn 1</option>
+                            <option value="Bàn 2">Bàn 2</option>
+                            <option value="Bàn 3">Bàn 3</option>
+                        </select>
+                    </td>
+                    <td>
+                        <div id="foods">
+                        <select class="food" style="padding:10px; width: 130px;" >
+                            <option value="Bún bò">Bún bò</option>
+                            <option value="Hủ tíu">Hủ tíu</option>
+                            <option value="Phở">Phở</option>
+                        </select>
+                    </td>
+                    </div>
+                </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
