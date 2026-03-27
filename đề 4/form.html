@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng kí CV</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="CV.js"></script>
+</head>
+<body>
+    <table id="table1" border="1" style="border-collapse: collapse;">
+        <tr >
+            <th colspan="2" style="text-align: center;">Đăng kí CV</th>
+        </tr>
+        <tr>
+            <td><strong>Họ và tên</strong></td>
+            <td><input type="text" id="nameInput" placeholder="Nguyễn Văn C"></td>
+        </tr>
+        <tr>
+             <td><strong>Địa chỉ</strong></td>
+            <td><input type="text" id="addInput" placeholder="TP HCM"></td>
+        </tr>
+        <tr>
+             <td><strong>Điện thoại</strong></td>
+            <td><input type="text" id="phoneInput" placeholder="0900000000"></td>
+        </tr>
+        <tr>
+             <td><strong>Email</strong></td>
+            <td><input type="text" id="emailInput" placeholder="ex@mail.com"></td>
+        </tr>
+        <tr>
+            <td><strong>Nghề nghiệp</strong></td>
+            <td><input type="text" id="jobInput" placeholder="Designer"></td>
+        </tr>
+        <tr>
+             <td><strong>Ảnh đại diện</strong></td>
+            <td><input type="file" id="fileInput"></td>
+        </tr>
+        <tr>
+             <td><strong>Kinh nghiệm làm việc</strong></td>
+            <td>
+                <table id="table2" border="1" style="border-collapse: collapse; margin:10px; margin-right: 50px">
+                <tr>
+                    <th>Vị trí công việc</th>
+                    <td ><input type="text" id="vitrijobInput" placeholder="Front End Developer"></td>
+                </tr>
+                <tr>
+                    <th style="vertical-align: top;">Thời gian</th>
+                    <td><label>Từ ngày</label>
+                        <input type="date" id="fromDate">
+                        <br><label>Đến ngày</label>
+                        <input type="date" id="toDate">
+                    </td>
+                </tr>
+                <tr>
+                    <th>Mô tả công việc</th>
+                    <td><textarea id="Mota" row="4" cols="30"></textarea></td>
+                </tr>
+            </table>
+            <br><button type="button" onclick='addKinhnghiem()'>Thêm</button>
+            </td>
+        </tr>
+        <tr>
+            <td colspan="2" style="text-align: center;">
+                <button type="button" onclick="dangki()">Đăng kí</button>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

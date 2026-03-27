@@ -1,0 +1,29 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phép toán</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js">    </script>
+    <script src="pheptoan.js"></script>
+</head>
+<body>
+    <label>Số hạng 1</label>
+    <input style="margin-left: 10px" type="number" id="firstNumberInput" placeholder="Nhập số hạng 1">
+    <label>Cộng</label>
+    <input type="radio" name="tinh" id="congSelected">
+    <label>Trừ</label>
+    <input type="radio" name="tinh" id="truSelected">
+    <label>Nhân</label>
+    <input type="radio" name="tinh" id="nhanSelected">
+    <label>Chia</label>
+    <input type="radio" name="tinh" id="chiaSelected">
+    <br><br>
+    <label>Số hạng 2</label>
+    <input style="margin-left: 10px" type="number" id="secondNumberInput" placeholder="Nhập số hạng 2"><br><br>
+    <label>Kết quả</label>
+    <input style="margin-left: 23px" id="ketqua" type="number" placeholder="Kết quả"><br>
+    <button type="button" onclick="Tinhtoan()">=</button>
+</body>
+</html>

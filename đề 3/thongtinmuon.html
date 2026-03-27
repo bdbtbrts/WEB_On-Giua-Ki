@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thông tin phiếu mượn</title>
+</head>
+<body>
+
+    <h1 style="text-align:center;">Thông tin phiếu mượn</h1>
+
+    <div id="content"></div>
+
+    <script>
+        // lấy dữ liệu từ localStorage
+        let data = JSON.parse(localStorage.getItem('phieuMuon'));
+
+        let html = "";
+
+        html += "<table border='1' cellpadding='8' cellspacing='0' style='margin:auto'>";
+        
+        html += "<tr><td><b>Tên độc giả</b></td><td>" + data.name + "</td></tr>";
+        html += "<tr><td><b>Số điện thoại</b></td><td>" + data.phone + "</td></tr>";
+        html += "<tr><td><b>Ngày mượn</b></td><td>" + data.date + "</td></tr>";
+
+        html += "<tr><td><b>Sách mượn</b></td><td><b>Hạn mượn</b></td></tr>";
+
+        // duyệt từng sách
+        for(let i = 0; i < data.book.length; i++){
+            html += "<tr>";
+            html += "<td>" + data.book[i].title + "</td>";
+            html += "<td>" + data.book[i].days + " ngày</td>";
+            html += "</tr>";
+        }
+
+        html += "<tr><td><b>Ghi chú</b></td><td>" + data.note + "</td></tr>";
+
+        html += "</table>";
+
+        // hiển thị ra màn hình
+        document.getElementById("content").innerHTML = html;
+    </script>
+
+</body>
+</html>

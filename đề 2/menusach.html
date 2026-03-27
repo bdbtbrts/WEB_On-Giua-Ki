@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chị Trúc bán sách nè mấy em</title>
+    <link href="giohang.html"> 
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="cau1.js"></script>
+    <a href="https://drive.google.com/file/d/1b5ksfGDIMKioZFW7dk8rPGSsRZxq1Kbq/view?usp=drive_link">Link đề</a>
+    
+</head>
+<body>
+    <form>
+        <table border="1" style="border-collapse: collapse;">
+            <tr>
+                <td style="width: 350px; color: blue; font-size: 14;"><p >MSSV:<i> Mã số SV</i></p></td>
+                <td style="width: 350px;color: blue; font-size: 14;"><p>Họ tên khách hàng:<i> Họ tên của khách hàng</i></p></td>
+                
+            </tr>
+            <tr>
+                <td colspan="2">
+                 <div style="display: flex;margin-left: 450px;">
+                    <img style="width: 50px;" src="https://media.istockphoto.com/id/1199755260/vi/vec-to/n%C3%BAt-k%C3%BD-hi%E1%BB%87u-gi%E1%BB%8F-h%C3%A0ng-m%C3%A0u-xanh.jpg?s=170667a&w=0&k=20&c=-tCgD8yVRL9lkuJV034P7-VJCpJmNZm_ptwG8u5QFPM=">
+                    <button type="button" onclick="openCart()">Giỏ Hàng</button>
+                 </div>
+                <div>
+                    <div style="display: flex; gap: 40px;margin-left:20px">
+                    <div>
+                        <img style="width: 150px;"src="https://www.netabooks.vn/Data/Sites/1/Product/6476/nha-gia-kim-01.jpg">
+                        <p style="margin-left:30px">Nhà giả kim</p>
+                        <p style="margin-left:30px">Giá: 69000</p>
+                        <button style="margin-left:30px" type="button" onclick="savetoCart('Nhà giả kim',69000)">Chọn mua</button>
+                    </div>
+                     <div>
+                        <img style="width: 100px" src="https://cdn1.fahasa.com/media/catalog/product/k/h/khoinghiep40_bia1.jpg">
+                        <p>Khởi nghiệp 4.0</p>
+                        <p>Giá: 139000</p>
+                        <button type="button" onclick="savetoCart('Khởi nghiệp 4.0',139000)">Chọn mua</button>
+                    </div>
+                     <div>
+                        <img style="width: 150px" src="https://cdn1.fahasa.com/media/catalog/product/8/9/8936066685412.jpg">
+                        <p>Tư duy phản biện</p>
+                        <p>Giá: 85000</p>
+                        <button type="button" onclick="savetoCart('Tư duy phản biện',85000)">Chọn mua</button>
+                    </div>
+                     <div>
+                        <img style="width: 150px" src="https://cdn1.fahasa.com/media/catalog/product/n/x/nxbtre_full_05422022_014206.jpg">
+                        <p>Trên đường băng</p>
+                        <p>Giá: 80000</p>
+                        <button type="button" onclick="savetoCart('Trên đường băng',80000)">Chọn mua</button>
+                    </div>
+                </div>
+                <div style="display: flex;gap: 40px; margin-left:40px">
+                    <div>
+                        <img style="width: 100px" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRU01IWK5NRbSreMs2WU_Wmv2HcRRQM8Jkf_w&s">
+                        <p>Tokyo hoàng đạo án</p>
+                        <p>Giá: 90000</p>
+                        <button type="button" onclick="savetoCart('Tokyo hoàng đạo án',90000)">Chọn mua</button>
+                    </div>
+                     <div>
+                        <img style="width: 100px; margin-left: 20px;" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe2epj2UArkOmGtNcqcRP06ajIo4LBbJIkBg&s">
+                        <p style="text-align: center;">Biên niên sử thế giới bằng hình </p>
+                        <p>Giá: 330000</p>
+                        <button type="button" onclick="savetoCart('Biên niên sử thế giới bằng hình',330000)">Chọn mua</button>
+                    </div>
+                     <div>
+                        <img style="width: 150px" src="https://cdn1.fahasa.com/media/catalog/product/8/9/8936071673916_1_1.jpg">
+                        <p>Lịch sử thế giới</p>
+                        <p>Giá: 590000</p>
+                        <button type="button" onclick="savetoCart('Lịch sử thế giới',590000)">Chọn mua</button>
+                    </div>
+                     <div>
+                        <img style="width: 150px" src="https://cdn1.fahasa.com/media/catalog/product/8/9/8935270703554.jpg">
+                        <p style="margin-left:30px">Sapiens</p>
+                        <p style="margin-left:30px">Giá:290000</p>
+                        <button style="margin-left:30px" type="button" onclick="savetoCart('Sapiens',290000)">Chọn mua</button>
+                    </div>
+                </div>
+                </div>
+                 </td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

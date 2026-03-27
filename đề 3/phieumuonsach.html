@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phiếu mượn sách</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="muonsach.js"></script>
+    <a href="https://drive.google.com/file/d/1DToTLjGglSNL92HMvgJhRazFqgWV0QLP/view?usp=drive_link">Link đề</a>
+</head>
+<body>
+    <h1>Thông tin phiếu mượn sách</h1>
+    <h3>Họ tên độc giả</h3>
+    <input type="text" id="nameInput" placeholder="abc">
+    <h3>Số điện thoại</h3>
+    <input type="text" id="phoneInput" placeholder="0123456789">
+    <h3>Ngày mượn sách</h3>
+    <input type="date" id="dateInput" placeholder="18/03/2026">
+    <h3>Tựa sách</h3>
+    <div id="books">
+        <select class="bookname">           <!--chỗ này dùng class vì có nhiều phần tử có tính chất giống nhau (đều là sách)-->
+        <option value="Nexus|7">Nexus</option>
+        <option value="Bố già|7">Bố già</option>
+        <option value="Số đỏ|7">Số đỏ</option>
+        <option value="Rừng Na Uy|14">Rừng Na Uy</option>
+        <option value="Xứ cát|14">Xứ cát</option>
+        <option value="Gió đầu mùa|14">Gió đầu mùa</option>
+    </select><br><br>
+    </div>
+   
+    <button type="button" onclick="addmorebook()">Thêm sách mượn</button>
+    <h3>Ghi chú</h3>
+    <input type="text" id="note" ><br><br>
+    <button type="button" onclick="addtoForm()">Thêm</button>
+    <button type="button" onclick="reset()">Reset</button>
+    <!--hiển thị thông tin mượn sách khi click vào nút thêm-->
+    <div id="list"></div>
+</body>
+</html>

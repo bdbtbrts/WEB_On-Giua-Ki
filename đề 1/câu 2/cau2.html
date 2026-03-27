@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mại dô dùm em</title>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"> </script>
+    <script src="cau2.js"></script>
+</head>
+<body>
+    <form>
+        <div style="display: flex">
+            <div>
+                <img style="width: 300px;" src="tivi.jpg">
+                <p>Giá: 12.000.000 (đồng)</p>
+                <button type="button" onclick="savetoCart('Ti vi',12000000)">Thêm vào giỏ hàng</button>
+                <!--khi click nút thêm vào giỏ hàng thì gọi hàm addtocart và mang theo thông tin trong ngoặc-->
+            </div>
+            <div>
+                <img style="width: 300px;" src="tulanh.jpg"> 
+                <p>Giá: 10.000.000 (đồng)</p>
+                <button  type="button" onclick="savetoCart('Tủ lạnh',10000000)">Thêm vào giỏ hàng</button>
+            </div>
+            <div>
+                <img style="width: 300px;" src="maygiat.jpg"> 
+                <p>Giá: 13.000.000 (đồng)</p>
+                <button type="button" onclick="savetoCart('Máy giặt',13000000)">Thêm vào giỏ hàng</button>
+            </div>
+
+        </div><br>
+    </form>
+    <p style="margin-left:200px">Các mặt hàng đã chọn</p>
+    <table id="table" border="1" style="border-collapse: collapse; margin-left:200px">
+        <thead>
+            <tr>
+            <th>Các mặt hàng đã chọn</th>
+            <th>Số lượng</th>
+            <th>Giá</th>
+            <th>Chức năng</th>
+            </tr>
+        </thead>
+       
+        <tbody>
+            <!--input trong js-->
+        </tbody>
+    </table>
+
+</body>
+</html>
